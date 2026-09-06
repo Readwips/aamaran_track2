@@ -8,9 +8,7 @@ Bisa input manual atau langsung pindai email Gmail untuk mendeteksi lamaran, und
 
 **[Download CarrePath.apk](https://github.com/Readwips/apk_CareerPath-readwips-/releases/download/carrepath-1.1-debug/CarrePath.apk)**
 
-Klik tautan di atas untuk langsung mengunduh APK dari GitHub Releases, tanpa perlu build sendiri.
-
-Android 6.0+ · Versi 1.1 · Build debug untuk pengujian, bukan versi produksi.
+Android 6.0+ · Versi 1.1 · Build debug untuk pengujian.
 
 ## Fitur
 
